@@ -13,7 +13,7 @@ Este sistema no depende de Claude en sí. Son **notas en texto plano + un archiv
 | Opción | Costo | Qué tan bien funciona | Para quién |
 |---|---|---|---|
 | **A. Claude Code con API key** | Pagas solo lo que usas | ⭐⭐⭐ Igual que con Pro | Quien lo usa poco o de vez en cuando |
-| **B. Gemini CLI** | Gratis (con límites diarios) | ⭐⭐ Muy bien para rutinas diarias | La opción gratis más fácil |
+| **B. Gemini CLI** | Gratis con API key de AI Studio (límites diarios, modelos Flash) | ⭐⭐ Muy bien para rutinas diarias | La opción gratis más fácil |
 | **C. Codex CLI (OpenAI)** | Incluido en algunos planes de ChatGPT | ⭐⭐ Bien | Quien ya paga ChatGPT |
 | **D. Modelo local (Ollama + opencode)** | Gratis y 100 % privado | ⭐ Básico; necesita buena PC | Privacidad total, sin internet |
 
@@ -42,7 +42,7 @@ Es exactamente el mismo sistema que con Pro. La diferencia es que pagas por uso 
 
 ## B. Gemini CLI (gratis)
 
-El agente de terminal de Google. Con una cuenta personal de Google tiene un nivel gratuito con límite diario, de sobra para las rutinas normales.
+El agente de terminal de Google. **Desde el 18 de junio de 2026 ya no acepta el login gratis con cuenta de Google**; el camino gratis es una API key de [Google AI Studio](https://aistudio.google.com/apikey) (modelos Flash, con límite diario).
 
 1. Instala [Node.js](https://nodejs.org) (versión LTS):
    ```powershell
@@ -60,7 +60,7 @@ El agente de terminal de Google. Con una cuenta personal de Google tiene un nive
    ```powershell
    gemini
    ```
-   La primera vez te pide iniciar sesión con Google.
+   La primera vez elige **Use Gemini API Key** y pega tu key de AI Studio. Nunca la guardes dentro del vault.
 
 Escribe `morning` y sigue la misma receta.
 
