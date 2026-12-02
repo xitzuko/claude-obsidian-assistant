@@ -1,4 +1,4 @@
-# install-morning-task.ps1
+﻿# install-morning-task.ps1
 # Registra la tarea programada "Assistant - Morning", que corre Scripts/morning-auto.ps1 al iniciar sesión.
 # Uso (PowerShell normal, no admin):
 #   powershell -ExecutionPolicy Bypass -File Scripts\install-morning-task.ps1

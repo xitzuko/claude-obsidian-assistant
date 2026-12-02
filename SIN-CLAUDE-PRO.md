@@ -2,6 +2,8 @@
 
 Este sistema no depende de Claude en sí. Son **notas en texto plano + un archivo de instrucciones (`CLAUDE.md`)**. Cualquier asistente de IA que pueda **leer y escribir archivos en una carpeta** puede seguir las mismas rutinas (`morning`, `ingest`, `end of day`…).
 
+> ✅ **Lo más fácil:** la **[edición gratis](https://github.com/xitzuko/obsidian-ai-assistant-free)** ya viene adaptada a Gemini CLI (opción B), con su propio instalador automático. Esta guía es para quien quiere otra opción.
+
 > ⚠️ Precios, planes y límites gratuitos cambian seguido. Revisa la página oficial de cada herramienta antes de elegir.
 
 ---

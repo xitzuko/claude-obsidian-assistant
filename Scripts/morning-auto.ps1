@@ -1,4 +1,4 @@
-# morning-auto.ps1
+﻿# morning-auto.ps1
 # Corre la rutina "morning" con Claude Code sin supervisión, una vez al día, al iniciar sesión en Windows.
 # La dispara la tarea programada "Assistant - Morning" (créala con Scripts/install-morning-task.ps1).
 # Log: Scripts/logs/morning-YYYY-MM-DD.log

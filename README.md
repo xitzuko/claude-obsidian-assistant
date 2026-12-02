@@ -8,6 +8,9 @@ Claude lee y escribe directo en tus notas. Con eso:
 - recuerda quién eres y cómo te gusta trabajar;
 - y va construyendo un **wiki personal** que crece con cada artículo, video o nota que le des.
 
+> **Dos ediciones:** esta es la de **Claude** (Claude Pro/Max o API key). Si no tienes Claude Pro, usa la **[edición gratis con Gemini CLI](https://github.com/xitzuko/obsidian-ai-assistant-free)**.
+> Las dos tienen instalador automático (sección 3).
+
 > No es una app ni un plugin. Son **carpetas de notas + un archivo de instrucciones (`CLAUDE.md`)**. Todo es texto plano en tu PC y lo puedes cambiar como quieras.
 
 ---
@@ -74,11 +77,32 @@ La clave es **`CLAUDE.md`**. Claude Code lee automáticamente ese archivo al abr
   - la app **Claude Desktop**, en la pestaña **Code** (lo más fácil), o
   - la terminal, con el comando `claude`.
 
-> 💸 **¿No tienes Claude Pro?** El sistema funciona igual con una API key (pago por uso) o con herramientas gratis como Gemini CLI o un modelo local. Guía: **[Usar el sistema sin Claude Pro](SIN-CLAUDE-PRO.md)**.
+> 💸 **¿No tienes Claude Pro?**
+> - **Gratis:** usa la edición gratuita, que corre con Gemini CLI: **[obsidian-ai-assistant-free](https://github.com/xitzuko/obsidian-ai-assistant-free)**.
+> - **Pago por uso:** esta misma edición con una API key, o con otras herramientas. Guía: **[Usar el sistema sin Claude Pro](SIN-CLAUDE-PRO.md)**.
 
 ---
 
 ## 3. Instalación (15 min)
+
+### ⚡ Instalación automática (recomendada, Windows)
+Abre **PowerShell** (no hace falta como administrador) y pega:
+```powershell
+irm https://raw.githubusercontent.com/xitzuko/claude-obsidian-assistant/main/install.ps1 | iex
+```
+El script:
+1. te pregunta dónde crear el vault (por defecto `C:\Users\<tú>\Asistente`) y nunca escribe en una carpeta con archivos;
+2. descarga esta plantilla;
+3. deja Obsidian configurado: plugins Templater, Dataview y Tasks, notas diarias en `Daily/` y adjuntos en `Raw/assets`;
+4. instala lo que falte: Obsidian (con winget) y Claude Code (instalador oficial);
+5. opcional: activa el morning automático (sección 7).
+
+Al terminar, abre una terminal nueva, entra a la carpeta y escribe `claude`. Sigue en [4. Primeros pasos](#4-primeros-pasos).
+
+> 💡 Antes de correr un script de internet, puedes leerlo: [install.ps1](install.ps1).
+> Si Obsidian pregunta *"Trust author and enable plugins"*, elige confiar: son los 3 plugins de arriba.
+
+### Instalación manual
 
 ### Paso 1: Descarga la plantilla
 Elige una opción:
