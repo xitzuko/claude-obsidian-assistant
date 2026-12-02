@@ -14,7 +14,7 @@ Claude lee y escribe directo en tus notas. Con eso:
 
 ## 📖 Índice
 1. [Cómo funciona](#1-cómo-funciona)
-2. [Qué necesitas](#2-qué-necesitas)
+2. [Qué necesitas](#2-qué-necesitas) · [sin Claude Pro](SIN-CLAUDE-PRO.md)
 3. [Instalación (15 min)](#3-instalación-15-min)
 4. [Primeros pasos](#4-primeros-pasos)
 5. [Los comandos](#5-los-comandos)
@@ -73,6 +73,8 @@ La clave es **`CLAUDE.md`**. Claude Code lee automáticamente ese archivo al abr
 - **[Claude Code](https://claude.com/claude-code)**, con una suscripción de Claude (Pro o Max) o una API key. Se usa desde:
   - la app **Claude Desktop**, en la pestaña **Code** (lo más fácil), o
   - la terminal, con el comando `claude`.
+
+> 💸 **¿No tienes Claude Pro?** El sistema funciona igual con una API key (pago por uso) o con herramientas gratis como Gemini CLI o un modelo local. Guía: **[Usar el sistema sin Claude Pro](SIN-CLAUDE-PRO.md)**.
 
 ---
 
